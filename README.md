@@ -1,6 +1,6 @@
 # Price Calculator
 
-A small Node.js price calculator built around composable helper functions for discounts, tax on the discounted subtotal, final pricing, and summary objects.
+A small Node.js price calculator built around composable helper functions for discounts, tax on the discounted subtotal, final pricing, and summary objects. https://roadmap.sh/projects/js-price-calculator
 
 ## Functions
 
